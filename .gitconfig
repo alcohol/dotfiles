@@ -20,7 +20,7 @@ autosetupmerge = true
 [user]
 name = Rob Bast
 email = rob.bast@gmail.com
-signingkey = 73076E35E6165F39
+signingkey = /home/rob/.ssh/id_ed25519.pub
 
 [commit]
 gpgsign = true
@@ -89,3 +89,8 @@ defaultBranch = main
 
 [advice]
 skippedCherryPicks = false
+
+[gpg]
+format = ssh
+[gpg "ssh"]
+allowedSignersFile = /home/rob/.config/git/allowed_signers
