@@ -33,3 +33,9 @@ Thumbs.db
 # ansible vault
 .ansible-vault-password
 .vault_password
+
+# playwright mcp (claude code browser checks)
+.playwright-mcp/
+
+# ssh keys
+id_ed25519

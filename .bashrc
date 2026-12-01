@@ -24,6 +24,7 @@ export PATH="/usr/local/bin:/usr/bin:/bin:/usr/local/sbin:/usr/sbin:/sbin"
 [[ -d "$HOME/bin" ]] && PATH="$PATH:$HOME/bin"
 [[ -d "$HOME/.krew/bin" ]] && PATH="$PATH:$HOME/.krew/bin"
 [[ -d "$HOME/.local/bin" ]] && PATH="$PATH:$HOME/.local/bin"
+[[ -d "/snap/bin" ]] && PATH="$PATH:/snap/bin"
 
 # Source scripts found in ~/.bashrc.d/
 if [[ -d "$HOME/.bashrc.d" ]]; then
